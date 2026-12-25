@@ -1,0 +1,300 @@
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:226)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1111)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:148)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:117)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:108)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:71)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:391)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:382)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-25 16:09:04.076  1421  1991 E SQLiteDatabase: 	at java.lang.Thread.run(Thread.java:923)
+12-25 16:09:06.787   157   157 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-25 16:09:07.000     0     0 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+12-25 16:09:07.003     0     0 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+12-25 16:09:07.005     0     0 I init    : Service 'apexd' (pid 212) exited with status 0 oneshot service took 30.924999 seconds in background
+12-25 16:09:07.009     0     0 I init    : Sending signal 9 to service 'apexd' (pid 212) process group...
+12-25 16:09:07.011     0     0 I libprocessgroup: Successfully killed process cgroup uid 0 pid 212 in 0ms
+12-25 16:09:08.223  1277  1277 D CellBroadcastReceiver: onReceive Intent { act=android.intent.action.SERVICE_STATE flg=0x1000010 cmp=com.android.cellbroadcastreceiver.module/com.android.cellbroadcastreceiver.CellBroadcastReceiver (has extras) }
+12-25 16:09:08.226  1045  1045 I Telephony: isRttCurrentlySupported -- regular acct, hasVoiceAvailability: false
+12-25 16:09:08.226  1045  1045 I Telephony:  isRttSupported: false
+12-25 16:09:08.226  1045  1045 I Telephony:  isRoaming: false
+12-25 16:09:08.226  1045  1045 I Telephony:  isOnWfc: false
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: Error inserting format=12289 owner_package_name=null parent=-1 volume_name=internal date_modified=1683213674 _display_name=media _data=/product/media is_download=0 relative_path=null
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: android.database.sqlite.SQLiteDatabaseLockedException: database is locked (code 5 SQLITE_BUSY)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:938)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:88)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteDatabase.insertWithOnConflict(SQLiteDatabase.java:1701)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteDatabase.insert(SQLiteDatabase.java:1570)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertDirectory(MediaProvider.java:2773)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.getParent(MediaProvider.java:2794)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$14(MediaProvider.java:3060)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$14$MediaProvider(Unknown Source:0)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.-$$Lambda$MediaProvider$FjHWs2-fjgG761OzVFzdTX4EWZg.apply(Unknown Source:13)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:555)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:3056)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:3038)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:3470)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:3198)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2422)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:3522)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2413)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2186)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:699)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:689)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:649)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:272)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:366)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:329)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:226)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1111)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:148)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:117)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:108)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:71)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:391)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:382)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-25 16:09:10.991  1421  1991 E SQLiteDatabase: 	at java.lang.Thread.run(Thread.java:923)
+12-25 16:09:11.127   509  1009 I ActivityManager: Killing 1933:com.android.quicksearchbox/u0a102 (adj 975): empty #17
+12-25 16:09:11.150   278   278 I Zygote  : Process 1933 exited due to signal 9 (Killed)
+12-25 16:09:11.172   509   550 I libprocessgroup: Successfully killed process cgroup uid 10102 pid 1933 in 45ms
+12-25 16:09:13.569   509   656 E WifiHealthMonitor:  Hit PackageManager exception
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: android.content.pm.PackageManager$NameNotFoundException: com.google.android.wifi
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:206)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:178)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.extractCurrentSoftwareBuildInfo(WifiHealthMonitor.java:545)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.postBootSwBuildCheck(WifiHealthMonitor.java:477)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.postBootDetectionHandler(WifiHealthMonitor.java:468)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.access$200(WifiHealthMonitor.java:70)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor$2.onAlarm(WifiHealthMonitor.java:163)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at android.app.AlarmManager$ListenerWrapper.run(AlarmManager.java:239)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at android.os.Looper.loop(Looper.java:223)
+12-25 16:09:13.569   509   656 E WifiHealthMonitor: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-25 16:09:13.603   509   622 D WifiNl80211Manager: Scan result ready event
+12-25 16:09:13.603   509   622 D WifiNative: Scan result ready event
+12-25 16:09:15.401     0     0 D logd    : logdr: UID=2000 GID=2000 PID=2416 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+12-25 16:09:15.232   298   343 D goldfish-address-space: claimShared: Ask to claim region [0x3fd67b000 0x3fd743000]
+12-25 16:09:15.382   159   159 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-25 16:09:15.382  2421  2421 I Gralloc4: mapper 4.x is not supported
+12-25 16:09:15.389  2421  2421 D HostConnection: createUnique: call
+12-25 16:09:15.389  2421  2421 D HostConnection: HostConnection::get() New Host Connection established 0x7bfa937d42d0, tid 2421
+12-25 16:09:15.389  2421  2421 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-25 16:09:15.390  2421  2421 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-25 16:09:15.395  2421  2421 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-25 16:09:15.430  2425  2427 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+12-25 16:09:15.444  2430  2432 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+12-25 16:09:15.512  2433  2433 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:09:15.513  2433  2433 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:09:15.513  2433  2433 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:09:15.513  2433  2433 I AndroidRuntime: Using default boot image
+12-25 16:09:15.513  2433  2433 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:09:15.513  2433  2433 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:09:15.513  2433  2433 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:09:15.515  2433  2433 I app_process: Core platform API reporting enabled, enforcing=false
+12-25 16:09:15.508  2433  2433 W app_process: type=1400 audit(0.0:35): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:15.508  2433  2433 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-25 16:09:15.508  2433  2433 W app_process: type=1400 audit(0.0:38): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:15.561  2433  2433 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-25 16:09:15.561  2433  2433 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-25 16:09:15.563  2433  2433 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-25 16:09:15.564  2433  2433 I app_process: The ClassLoaderContext is a special shared library.
+12-25 16:09:15.569  2433  2433 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-25 16:09:15.571  2433  2433 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:09:15.580  2433  2433 D AndroidRuntime: Shutting down VM
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: Error inserting format=12289 owner_package_name=null parent=-1 volume_name=internal date_modified=1683213674 _display_name=audio _data=/product/media/audio is_download=0 relative_path=null
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: android.database.sqlite.SQLiteDatabaseLockedException: database is locked (code 5 SQLITE_BUSY)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:938)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:88)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteDatabase.insertWithOnConflict(SQLiteDatabase.java:1701)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteDatabase.insert(SQLiteDatabase.java:1570)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertDirectory(MediaProvider.java:2773)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.getParent(MediaProvider.java:2794)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$14(MediaProvider.java:3060)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$14$MediaProvider(Unknown Source:0)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.-$$Lambda$MediaProvider$FjHWs2-fjgG761OzVFzdTX4EWZg.apply(Unknown Source:13)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:555)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:3056)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:3038)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:3470)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:3198)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2422)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:3522)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2413)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2186)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:699)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:689)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:649)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:272)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:366)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:329)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:226)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1111)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:148)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:117)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:108)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:71)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:391)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:382)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-25 16:09:17.569  1421  1991 E SQLiteDatabase: 	at java.lang.Thread.run(Thread.java:923)
+12-25 16:09:19.063  2448  2448 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:09:19.064  2448  2448 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:09:19.064  2448  2448 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:09:19.064  2448  2448 I AndroidRuntime: Using default boot image
+12-25 16:09:19.064  2448  2448 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:09:19.064  2448  2448 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:09:19.064  2448  2448 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:09:19.066  2448  2448 I app_process: Core platform API reporting enabled, enforcing=false
+12-25 16:09:19.060  2448  2448 W app_process: type=1400 audit(0.0:39): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:19.060  2448  2448 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-25 16:09:19.060  2448  2448 W app_process: type=1400 audit(0.0:42): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:19.101  2448  2448 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-25 16:09:19.101  2448  2448 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-25 16:09:19.103  2448  2448 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-25 16:09:19.104  2448  2448 I app_process: The ClassLoaderContext is a special shared library.
+12-25 16:09:19.109  2448  2448 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-25 16:09:19.112  2448  2448 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:09:19.116  2448  2448 D AndroidRuntime: Shutting down VM
+12-25 16:09:22.594  2475  2475 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:09:22.595  2475  2475 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:09:22.595  2475  2475 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:09:22.595  2475  2475 I AndroidRuntime: Using default boot image
+12-25 16:09:22.595  2475  2475 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:09:22.595  2475  2475 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:09:22.595  2475  2475 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:09:22.596  2475  2475 I app_process: Core platform API reporting enabled, enforcing=false
+12-25 16:09:22.592  2475  2475 W app_process: type=1400 audit(0.0:43): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:22.592  2475  2475 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-25 16:09:22.592  2475  2475 W app_process: type=1400 audit(0.0:46): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:22.628  2475  2475 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-25 16:09:22.628  2475  2475 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-25 16:09:22.630  2475  2475 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-25 16:09:22.631  2475  2475 I app_process: The ClassLoaderContext is a special shared library.
+12-25 16:09:22.636  2475  2475 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-25 16:09:22.638  2475  2475 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:09:22.642  2475  2475 D AndroidRuntime: Shutting down VM
+12-25 16:09:23.328   509   660 D ConnectivityService: handleLingerComplete for [100 CELLULAR]
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: Error inserting format=12289 owner_package_name=null parent=-1 volume_name=internal date_modified=1683213674 _display_name=ringtones _data=/product/media/audio/ringtones is_download=0 relative_path=null
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: android.database.sqlite.SQLiteDatabaseLockedException: database is locked (code 5 SQLITE_BUSY)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:938)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:88)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteDatabase.insertWithOnConflict(SQLiteDatabase.java:1701)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.database.sqlite.SQLiteDatabase.insert(SQLiteDatabase.java:1570)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertDirectory(MediaProvider.java:2773)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.getParent(MediaProvider.java:2794)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$14(MediaProvider.java:3060)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$14$MediaProvider(Unknown Source:0)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.-$$Lambda$MediaProvider$FjHWs2-fjgG761OzVFzdTX4EWZg.apply(Unknown Source:13)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:555)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:3056)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:3038)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:3470)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:3198)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2422)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:3522)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2413)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2186)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:699)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:689)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:649)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:272)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:366)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:329)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:226)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1111)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:148)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:117)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:108)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:71)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:391)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:382)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-25 16:09:24.514  1421  1991 E SQLiteDatabase: 	at java.lang.Thread.run(Thread.java:923)
+12-25 16:09:26.122  2489  2489 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:09:26.123  2489  2489 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:09:26.123  2489  2489 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:09:26.123  2489  2489 I AndroidRuntime: Using default boot image
+12-25 16:09:26.123  2489  2489 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:09:26.123  2489  2489 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:09:26.123  2489  2489 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:09:26.116  2489  2489 W app_process: type=1400 audit(0.0:47): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:26.124  2489  2489 I app_process: Core platform API reporting enabled, enforcing=false
+12-25 16:09:26.116  2489  2489 W app_process: type=1400 audit(0.0:48): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:26.116  2489  2489 I chatty  : uid=2000(shell) app_process identical 1 line
+12-25 16:09:26.116  2489  2489 W app_process: type=1400 audit(0.0:50): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:26.159  2489  2489 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-25 16:09:26.159  2489  2489 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-25 16:09:26.161  2489  2489 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-25 16:09:26.161  2489  2489 I app_process: The ClassLoaderContext is a special shared library.
+12-25 16:09:26.167  2489  2489 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-25 16:09:26.169  2489  2489 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:09:26.175  2489  2489 D AndroidRuntime: Shutting down VM
+12-25 16:09:26.319   509  2447 I ActivityManager: Killing 2053:com.android.camera2/u0a109 (adj 985): empty #17
+12-25 16:09:26.320   509  2447 I ActivityManager: Killing 2014:com.android.calendar/u0a111 (adj 985): empty #18
+12-25 16:09:26.323   509  2447 I ActivityManager: Killing 1296:com.android.cellbroadcastreceiver/u0a64 (adj 995): empty #19
+12-25 16:09:26.331   278   278 I Zygote  : Process 2053 exited due to signal 9 (Killed)
+12-25 16:09:26.334   278   278 I Zygote  : Process 2014 exited due to signal 9 (Killed)
+12-25 16:09:26.551     0     0 I binder  : undelivered transaction 75015, process died.
+12-25 16:09:26.339   278   278 I Zygote  : Process 1296 exited due to signal 9 (Killed)
+12-25 16:09:26.371   509   550 I libprocessgroup: Successfully killed process cgroup uid 10109 pid 2053 in 48ms
+12-25 16:09:26.371   509   550 I libprocessgroup: Successfully killed process cgroup uid 10111 pid 2014 in 0ms
+12-25 16:09:26.371   509   550 I libprocessgroup: Successfully killed process cgroup uid 10064 pid 1296 in 0ms
+12-25 16:09:29.652  2503  2503 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:09:29.653  2503  2503 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:09:29.653  2503  2503 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:09:29.653  2503  2503 I AndroidRuntime: Using default boot image
+12-25 16:09:29.653  2503  2503 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:09:29.653  2503  2503 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:09:29.653  2503  2503 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:09:29.654  2503  2503 I app_process: Core platform API reporting enabled, enforcing=false
+12-25 16:09:29.648  2503  2503 W app_process: type=1400 audit(0.0:51): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:29.648  2503  2503 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-25 16:09:29.648  2503  2503 W app_process: type=1400 audit(0.0:54): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1182 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-25 16:09:29.686  2503  2503 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-25 16:09:29.687  2503  2503 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-25 16:09:29.688  2503  2503 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-25 16:09:29.689  2503  2503 I app_process: The ClassLoaderContext is a special shared library.
+12-25 16:09:29.694  2503  2503 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-25 16:09:29.697  2503  2503 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:09:29.701  2503  2503 D AndroidRuntime: Shutting down VM
+12-25 16:09:33.149   298   343 D goldfish-address-space: claimShared: Ask to claim region [0x3fd67b000 0x3fd743000]
+12-25 16:09:33.152   159   159 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-25 16:09:33.152  2520  2520 I Gralloc4: mapper 4.x is not supported
+12-25 16:09:33.155  2520  2520 D HostConnection: createUnique: call
+12-25 16:09:33.156  2520  2520 D HostConnection: HostConnection::get() New Host Connection established 0x71b781d19f90, tid 2520
+12-25 16:09:33.156  2520  2520 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-25 16:09:33.156  2520  2520 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-25 16:09:33.164  2520  2520 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-25 16:09:33.407     0     0 D logd    : logdr: UID=2000 GID=2000 PID=2522 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
