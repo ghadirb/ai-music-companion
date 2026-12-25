@@ -159,6 +159,36 @@ class RecommendationEngineV2Test {
         assertTrue(d.weightForAge(2 * DAY) > d.weightForAge(40 * DAY))
     }
 
+    @Test fun recentlyPlayedTracksRecoverGraduallyInsteadOfLeavingCooldownAbruptly() {
+        val scorer = com.ghadirb.aimusic.recommendation.ranking.RecencyScorer()
+        val cfg = config.recency
+        val immediate = scorer.repeatFactor(0L, cfg)
+        val halfway = scorer.repeatFactor(cfg.repeatRecoveryMs / 2, cfg)
+        val recovered = scorer.repeatFactor(cfg.repeatRecoveryMs, cfg)
+        val longAfter = scorer.repeatFactor(cfg.repeatRecoveryMs * 2, cfg)
+
+        assertEquals(cfg.repeatPenaltyFloor, immediate, 1e-9)
+        assertTrue(halfway > immediate && halfway < recovered)
+        assertEquals(1.0, recovered, 1e-9)
+        assertEquals(1.0, longAfter, 1e-9)
+        assertEquals(immediate, scorer.repeatFactor(-1L, cfg), 1e-9)
+    }
+
+    @Test fun repeatRecoverySettingsAreValidated() {
+        try {
+            RecencyConfig(repeatRecoveryMs = 0L)
+            fail("repeat recovery duration must be positive")
+        } catch (_: IllegalArgumentException) {
+            // expected
+        }
+        try {
+            RecencyConfig(repeatPenaltyFloor = 1.5)
+            fail("repeat penalty floor must be in 0..1")
+        } catch (_: IllegalArgumentException) {
+            // expected
+        }
+    }
+
     @Test fun recencyAnchorsMustBeSorted() {
         try {
             RecencyConfig(anchors = listOf(5.0 to 1.0, 1.0 to 0.5))

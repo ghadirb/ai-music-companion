@@ -148,10 +148,10 @@ class RecencyScorer {
         val last = v.lastPlayedAt
         if (last != null) {
             val age = max(0L, ctx.nowMs - last)
-            // Played within the last hours: do not serve it again right away.
-            if (age < REPEAT_GUARD_MS) score *= 0.3
+            // Ease recently played tracks back into recommendations over a configurable window.
+            score *= repeatFactor(age, ctx.config.recency)
             // A liked track that has been resting for a long time deserves a comeback.
-            else if (age >= REDISCOVER_AFTER_MS && (v.favorite || (s?.completionScore ?: 0.0) >= 0.7)) {
+            if (age >= REDISCOVER_AFTER_MS && (v.favorite || (s?.completionScore ?: 0.0) >= 0.7)) {
                 score = max(score, 0.3 + 0.4 * min(1.0, age / (120.0 * DAY_MS)))
             }
         } else if (ctx.nowMs - v.dateAdded in 0..NEW_TRACK_MS) {
@@ -160,9 +160,15 @@ class RecencyScorer {
         return score.coerceIn(0.0, 1.0)
     }
 
+    internal fun repeatFactor(ageMs: Long, config: com.ghadirb.aimusic.recommendation.config.RecencyConfig): Double {
+        val age = ageMs.coerceAtLeast(0L)
+        if (age >= config.repeatRecoveryMs) return 1.0
+        val progress = age.toDouble() / config.repeatRecoveryMs
+        return config.repeatPenaltyFloor + (1.0 - config.repeatPenaltyFloor) * progress
+    }
+
     private companion object {
         const val DAY_MS = 24L * 60 * 60 * 1000
-        const val REPEAT_GUARD_MS = 3L * 60 * 60 * 1000
         const val REDISCOVER_AFTER_MS = 30L * DAY_MS
         const val NEW_TRACK_MS = 14L * DAY_MS
     }

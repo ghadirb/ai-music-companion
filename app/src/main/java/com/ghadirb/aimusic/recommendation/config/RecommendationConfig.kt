@@ -6,7 +6,7 @@ import kotlin.math.abs
  * Version of the recommendation algorithm. It is stored with every cached section and every
  * recommendation event; bumping it (v3, v4, ML …) invalidates old caches automatically.
  */
-const val ALGORITHM_VERSION = "v2"
+const val ALGORITHM_VERSION = "v3"
 
 /**
  * Spec §4 — how a skip is interpreted depending on *when* it happened.
@@ -45,11 +45,17 @@ data class RecencyConfig(
         7.0 to 0.50,   // week
         30.0 to 0.20,  // month
         180.0 to 0.05  // older
-    )
+    ),
+    /** Recently played tracks recover gradually instead of becoming fully eligible after a fixed cutoff. */
+    val repeatRecoveryMs: Long = 24L * 60 * 60 * 1000,
+    /** Minimum recency multiplier immediately after a play (0..1). */
+    val repeatPenaltyFloor: Double = 0.15
 ) {
     init {
         require(anchors.isNotEmpty()) { "RecencyConfig needs at least one anchor" }
         require(anchors.zipWithNext().all { (a, b) -> a.first < b.first }) { "Recency anchors must be sorted by days" }
+        require(repeatRecoveryMs > 0L) { "Repeat recovery duration must be positive" }
+        require(repeatPenaltyFloor in 0.0..1.0) { "Repeat penalty floor must be in 0..1" }
     }
 }
 
