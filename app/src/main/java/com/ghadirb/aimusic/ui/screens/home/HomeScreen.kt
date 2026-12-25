@@ -323,7 +323,8 @@ fun HomeScreen(
                 onUpgrade = { feature -> access?.require(feature) {} },
                 onPlay = onTrackClick,
                 onRadio = { mix -> queueActions?.let { it.startRadio(mix.trackList, mix.type.titleFa) } },
-                onSave = viewModel::saveMixAsPlaylist
+                onSave = viewModel::saveMixAsPlaylist,
+                onNotInterested = viewModel::markNotInterested
             )
         }
 
@@ -337,7 +338,8 @@ fun HomeScreen(
                 onUpgrade = { feature -> access?.require(feature) {} },
                 onPlay = onTrackClick,
                 onRadio = { m -> queueActions?.let { it.startRadio(m.trackList, m.type.titleFa) } },
-                onSave = viewModel::saveMixAsPlaylist
+                onSave = viewModel::saveMixAsPlaylist,
+                onNotInterested = viewModel::markNotInterested
             )
         }
 
@@ -373,7 +375,8 @@ private fun MixBlock(
     onUpgrade: (PremiumFeature) -> Unit,
     onPlay: (TrackEntity, List<TrackEntity>) -> Unit,
     onRadio: (SmartMix) -> Unit,
-    onSave: (SmartMix) -> Unit
+    onSave: (SmartMix) -> Unit,
+    onNotInterested: (TrackEntity) -> Unit
 ) {
     val locked = lockedFeature != null
     SectionHeader(
@@ -390,9 +393,17 @@ private fun MixBlock(
         }
     )
     if (!locked) {
-        RecommendationRail(mix.tracks) { onPlay(it, mix.trackList) }
+        RecommendationRail(
+            items = mix.tracks,
+            onTrackClick = { onPlay(it, mix.trackList) },
+            onNotInterested = onNotInterested
+        )
     } else {
-        RecommendationRail(mix.tracks.take(previewCount)) { onUpgrade(lockedFeature!!) }
+        RecommendationRail(
+            items = mix.tracks.take(previewCount),
+            onTrackClick = { onUpgrade(lockedFeature!!) },
+            onNotInterested = onNotInterested
+        )
         Card(Modifier.fillMaxWidth().padding(top = 8.dp)) {
             Column(Modifier.padding(14.dp)) {
                 Text(
