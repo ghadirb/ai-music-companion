@@ -101,8 +101,8 @@ data class DiversityConfig(
     val topN: Int = 10,
     val maxPerArtist: Int = 2,
     val maxPerAlbum: Int = 2,
-    /** Null = no genre limit. */
-    val maxPerGenre: Int? = null
+    /** Null = no genre limit. Keep the top ten from being dominated by one genre by default. */
+    val maxPerGenre: Int? = 4
 )
 
 /** Spec §14 — exploitation / similar-discovery / exploration split. Shares must sum to 1.0. */
