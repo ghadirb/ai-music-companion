@@ -8,6 +8,7 @@ import com.ghadirb.aimusic.TestData.track
 import com.ghadirb.aimusic.data.local.entity.ListeningHistoryEntity
 import com.ghadirb.aimusic.data.local.entity.TrackEntity
 import com.ghadirb.aimusic.recommendation.cache.CachedItem
+import com.ghadirb.aimusic.recommendation.cache.CachedSection
 import com.ghadirb.aimusic.recommendation.cache.RecommendationCacheCodec
 import com.ghadirb.aimusic.recommendation.candidate.Candidate
 import com.ghadirb.aimusic.recommendation.candidate.CandidateSourceId
@@ -493,6 +494,25 @@ class RecommendationEngineV2Test {
         assertTrue(RecommendationCacheCodec.isFresh(NOW, NOW + 1_000, ttl))
         assertFalse(RecommendationCacheCodec.isFresh(NOW, NOW + ttl + 1, ttl))
         assertFalse(RecommendationCacheCodec.isFresh(NOW + 10_000, NOW, ttl))
+    }
+
+    @Test fun cachedSectionsMustRefreshWhenTrackIsRemovedOrMarkedNotInterested() {
+        val cached = CachedSection(
+            type = SectionType.FOR_YOU,
+            items = listOf(
+                CachedItem(1L, 0.9, "FAVORITE", emptyList()),
+                CachedItem(2L, 0.8, "SIMILAR_ARTIST", emptyList())
+            ),
+            generatedAt = NOW,
+            algorithmVersion = config.algorithmVersion
+        )
+        val available = mapOf(1L to track(1), 2L to track(2))
+        val excluded = mapOf(1L to track(1), 2L to track(2).copy(notInterested = true))
+        val removed = mapOf(1L to track(1))
+
+        assertFalse(RecommendationCacheCodec.hasUnavailableItems(cached, available))
+        assertTrue(RecommendationCacheCodec.hasUnavailableItems(cached, excluded))
+        assertTrue(RecommendationCacheCodec.hasUnavailableItems(cached, removed))
     }
 
     @Test fun cacheCodecRoundTripsAndSurvivesCorruption() {

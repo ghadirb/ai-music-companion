@@ -42,6 +42,10 @@ object RecommendationCacheCodec {
         return CachedSection(type, items, entity.generatedAt, entity.algorithmVersion)
     }
 
+    /** True when a cached suggestion was removed or explicitly excluded since this cache was generated. */
+    fun hasUnavailableItems(cached: CachedSection, tracksById: Map<Long, TrackEntity>): Boolean =
+        cached.items.any { item -> tracksById[item.trackId]?.notInterested != false }
+
     /** Rebuilds the UI model; tracks that no longer exist in the library are dropped. Null if nothing is left. */
     fun rebuild(cached: CachedSection, tracksById: Map<Long, TrackEntity>): RecommendationSection? {
         val items = cached.items.mapNotNull { item ->
