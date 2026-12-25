@@ -246,6 +246,21 @@ class RecommendationEngineV2Test {
         assertTrue(result.count { it.vector.albumId == "samealbum" } <= 2)
     }
 
+    @Test fun diversityLimitsTracksPerGenreWhenOtherGenresAreAvailable() {
+        val tracks = (1L..16L).map { id ->
+            track(
+                id,
+                artist = "Artist$id",
+                album = "Album$id",
+                genre = if (id <= 8L) "Pop" else "Genre$id"
+            )
+        }
+        val result = DiversityReRanker(DiversityConfig()).reRank(scored(vectorsOf(tracks)), limit = 10)
+        assertEquals(10, result.size)
+        assertTrue(result.count { it.vector.genreId == "pop" } <= 4)
+        assertEquals(result.size, result.map { it.trackId }.distinct().size)
+    }
+
     @Test fun diversityAdaptsInSmallLibraries() {
         val tracks = (1L..3L).map { id -> track(id, artist = "Solo", album = "OnlyAlbum") }
         val result = DiversityReRanker(DiversityConfig()).reRank(scored(vectorsOf(tracks)), limit = 10)
