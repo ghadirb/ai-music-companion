@@ -8,6 +8,8 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
@@ -267,14 +269,22 @@ fun HomeScreen(
                     style = MaterialTheme.typography.bodySmall,
                     modifier = Modifier.padding(bottom = 8.dp)
                 )
-                RecommendationRail(section.items) { onTrackClick(it, section.items.map { r -> r.track }) }
+                RecommendationRail(
+                    items = section.items,
+                    onTrackClick = { onTrackClick(it, section.items.map { r -> r.track }) },
+                    onNotInterested = viewModel::markNotInterested
+                )
             }
         } else {
             SectionHeader(emoji = "🎧", title = stringResource(R.string.card_today_pick))
             if (picks.isEmpty()) {
                 Text(stringResource(R.string.mood_cards_analyzing), style = MaterialTheme.typography.bodySmall)
             } else {
-                RecommendationRail(picks) { onTrackClick(it, picks.map { r -> r.track }) }
+                RecommendationRail(
+                    items = picks,
+                    onTrackClick = { onTrackClick(it, picks.map { r -> r.track }) },
+                    onNotInterested = viewModel::markNotInterested
+                )
             }
         }
 
@@ -313,7 +323,8 @@ fun HomeScreen(
                 onUpgrade = { feature -> access?.require(feature) {} },
                 onPlay = onTrackClick,
                 onRadio = { mix -> queueActions?.let { it.startRadio(mix.trackList, mix.type.titleFa) } },
-                onSave = viewModel::saveMixAsPlaylist
+                onSave = viewModel::saveMixAsPlaylist,
+                onNotInterested = viewModel::markNotInterested
             )
         }
 
@@ -327,7 +338,8 @@ fun HomeScreen(
                 onUpgrade = { feature -> access?.require(feature) {} },
                 onPlay = onTrackClick,
                 onRadio = { m -> queueActions?.let { it.startRadio(m.trackList, m.type.titleFa) } },
-                onSave = viewModel::saveMixAsPlaylist
+                onSave = viewModel::saveMixAsPlaylist,
+                onNotInterested = viewModel::markNotInterested
             )
         }
 
@@ -363,7 +375,8 @@ private fun MixBlock(
     onUpgrade: (PremiumFeature) -> Unit,
     onPlay: (TrackEntity, List<TrackEntity>) -> Unit,
     onRadio: (SmartMix) -> Unit,
-    onSave: (SmartMix) -> Unit
+    onSave: (SmartMix) -> Unit,
+    onNotInterested: (TrackEntity) -> Unit
 ) {
     val locked = lockedFeature != null
     SectionHeader(
@@ -380,9 +393,17 @@ private fun MixBlock(
         }
     )
     if (!locked) {
-        RecommendationRail(mix.tracks) { onPlay(it, mix.trackList) }
+        RecommendationRail(
+            items = mix.tracks,
+            onTrackClick = { onPlay(it, mix.trackList) },
+            onNotInterested = onNotInterested
+        )
     } else {
-        RecommendationRail(mix.tracks.take(previewCount)) { onUpgrade(lockedFeature!!) }
+        RecommendationRail(
+            items = mix.tracks.take(previewCount),
+            onTrackClick = { onUpgrade(lockedFeature!!) },
+            onNotInterested = onNotInterested
+        )
         Card(Modifier.fillMaxWidth().padding(top = 8.dp)) {
             Column(Modifier.padding(14.dp)) {
                 Text(
@@ -416,11 +437,20 @@ private fun sectionEmoji(type: com.ghadirb.aimusic.recommendation.section.Sectio
 }
 
 @Composable
-private fun RecommendationRail(items: List<Recommendation>, onTrackClick: (TrackEntity) -> Unit) {
+private fun RecommendationRail(
+    items: List<Recommendation>,
+    onTrackClick: (TrackEntity) -> Unit,
+    onNotInterested: (TrackEntity) -> Unit
+) {
     if (items.isEmpty()) return
     LazyRow {
         items(items, key = { it.track.id }) { rec ->
-            MusicCard(rec.track, ReasonText.best(rec), onClick = { onTrackClick(rec.track) })
+            MusicCard(
+                track = rec.track,
+                reason = ReasonText.best(rec),
+                onClick = { onTrackClick(rec.track) },
+                onNotInterestedClick = { onNotInterested(rec.track) }
+            )
         }
     }
 }
@@ -435,7 +465,13 @@ private fun TrackRail(tracks: List<TrackEntity>, onTrackClick: (TrackEntity) -> 
 }
 
 @Composable
-private fun MusicCard(track: TrackEntity, reason: String?, onClick: () -> Unit) {
+private fun MusicCard(
+    track: TrackEntity,
+    reason: String?,
+    onClick: () -> Unit,
+    onNotInterestedClick: (() -> Unit)? = null
+) {
+    var recommendationMenuOpen by rememberSaveable(track.id) { mutableStateOf(false) }
     Card(
         modifier = Modifier.padding(end = 12.dp).width(168.dp),
         shape = RoundedCornerShape(16.dp),
@@ -456,6 +492,25 @@ private fun MusicCard(track: TrackEntity, reason: String?, onClick: () -> Unit) 
                         contentDescription = null,
                         tint = MaterialTheme.colorScheme.onSurfaceVariant
                     )
+                }
+            }
+            if (onNotInterestedClick != null) {
+                Box(Modifier.align(Alignment.TopEnd)) {
+                    IconButton(onClick = { recommendationMenuOpen = true }) {
+                        Icon(Icons.Filled.MoreVert, contentDescription = "گزینه‌های پیشنهاد")
+                    }
+                    DropdownMenu(
+                        expanded = recommendationMenuOpen,
+                        onDismissRequest = { recommendationMenuOpen = false }
+                    ) {
+                        DropdownMenuItem(
+                            text = { Text("دیگر پیشنهاد نده") },
+                            onClick = {
+                                recommendationMenuOpen = false
+                                onNotInterestedClick()
+                            }
+                        )
+                    }
                 }
             }
         }

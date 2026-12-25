@@ -84,6 +84,20 @@ class HomeViewModel(
     /** Re-computes with the current tuning (called when returning to Home). */
     fun reload() { viewModelScope.launch { refresh(lastCount) } }
 
+    /** Removes a track from future smart suggestions without deleting it from the user's library. */
+    fun markNotInterested(track: TrackEntity) {
+        viewModelScope.launch {
+            try {
+                repository.setNotInterested(track.id, true)
+                _message.value = "این آهنگ از پیشنهادهای بعدی کنار گذاشته شد؛ فایل آن در کتابخانه باقی می‌ماند."
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _message.value = "ثبت بازخورد انجام نشد. دوباره تلاش کنید."
+            }
+        }
+    }
+
     private suspend fun refresh(count: Int) {
         lastCount = count
         try {

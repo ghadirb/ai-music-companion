@@ -70,8 +70,8 @@ class RecommendationEngine(
         var fresh = RecommendationCacheCodec.isFresh(generatedAt, nowMs, smartConfig.cache.ttlMs)
         // The time of day changed (e.g. "tonight" now applies) → recompute.
         if (fresh && TimeBuckets.bucketOf(generatedAt) != TimeBuckets.bucketOf(nowMs)) fresh = false
-        // Tracks were removed from the library since the cache was written.
-        if (fresh && cached.any { c -> c.items.any { it.trackId !in byId } }) fresh = false
+        // Library changes and explicit negative feedback must refill the section, not leave a short stale rail.
+        if (fresh && cached.any { RecommendationCacheCodec.hasUnavailableItems(it, byId) }) fresh = false
         // The user listened to several tracks (e.g. a skip streak) → adapt quickly (spec §9).
         if (fresh && repository.historyCountSince(generatedAt) >= REFRESH_AFTER_SESSIONS) fresh = false
         return CachedSections(sections, fresh)
