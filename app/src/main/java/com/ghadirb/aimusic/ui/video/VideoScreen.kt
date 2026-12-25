@@ -415,6 +415,12 @@ private fun VideoLibraryContent(repository: VideoRepository, modifier: Modifier 
                 IconButton(onClick = { selected = emptySet() }) { Icon(Icons.Filled.Clear, contentDescription = "لغو انتخاب") }
                 Text("${picked.size} انتخاب", Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
                 TextButton(onClick = { selected = state.videos.map { it.id }.toSet() }) { Text("همه") }
+            }
+            Row(
+                Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 4.dp),
+                horizontalArrangement = Arrangement.spacedBy(4.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
                 IconButton(onClick = { vm.setFavorites(picked.map { it.id }, !picked.all { it.isFavorite }); selected = emptySet() }) {
                     Icon(Icons.Filled.Favorite, contentDescription = "پسندیده")
                 }
