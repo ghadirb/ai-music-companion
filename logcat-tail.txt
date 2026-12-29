@@ -1,0 +1,300 @@
+12-29 14:27:51.141   285   285 I EffectsFactory: EffectCreate() create_effect
+12-29 14:27:51.145   285   285 I chatty  : uid=1041(audioserver) audio.service.r identical 1 line
+12-29 14:27:51.150   285   285 I EffectsFactory: EffectCreate() create_effect
+12-29 14:27:51.151   285   474 I EffectsFactory: EffectCreate() create_effect
+12-29 14:27:51.156   698   698 V AvrcpMediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-29 14:27:51.159   698   698 V AvrcpMediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-29 14:27:51.159   698   698 D AvrcpMediaPlayerList: onActiveSessionsChanged: controller: com.ghadirb.aimusic
+12-29 14:27:51.160   698   698 I AvrcpMediaPlayerList: Adding wrapped media player: com.ghadirb.aimusic at key: 1
+12-29 14:27:51.161   344   562 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10130 pid=2306
+12-29 14:27:51.162   344   562 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10130 => denied (90 us)
+12-29 14:27:51.227   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.227   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.227   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.messaging
+12-29 14:27:51.228   507   537 I RoleManagerService: Granting default roles...
+12-29 14:27:51.234   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.234   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.camera2
+12-29 14:27:51.235   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.235   507   545 W VoiceInteractionManager: no available voice interaction services found for user 0
+12-29 14:27:51.236   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AHg
+12-29 14:27:51.237  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.238   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.238   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.stk
+12-29 14:27:51.238   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.243   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.243   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.provision
+12-29 14:27:51.244   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.245   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.245   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.calendar
+12-29 14:27:51.245   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.246   507   545 W VoiceInteractionManager: no available voice interaction services found for user 0
+12-29 14:27:51.246   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AHk
+12-29 14:27:51.250   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.250   698   698 D AvrcpMediaPlayerList: Name of package changed: com.ghadirb.aimusic
+12-29 14:27:51.251   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.252   507   545 W VoiceInteractionManager: no available voice interaction services found for user 0
+12-29 14:27:51.254   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.254   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.gallery3d
+12-29 14:27:51.255   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.255   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.inputmethod.latin
+12-29 14:27:51.255   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.255   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.257   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.257   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.cellbroadcastreceiver.module
+12-29 14:27:51.257   507   545 W VoiceInteractionManager: no available voice interaction services found for user 0
+12-29 14:27:51.257   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AHo
+12-29 14:27:51.257   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.258   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AHs
+12-29 14:27:51.262   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.262   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.settings
+12-29 14:27:51.262   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AHw
+12-29 14:27:51.262   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.263   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AH0
+12-29 14:27:51.264  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.267   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.267   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.systemui
+12-29 14:27:51.268   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.268   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AH4
+12-29 14:27:51.270   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.270   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.permissioncontroller
+12-29 14:27:51.270   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.271   507   545 W VoiceInteractionManager: no available voice interaction services found for user 0
+12-29 14:27:51.274  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.275   698   698 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-29 14:27:51.275   698   698 D AvrcpMediaPlayerList: Name of package changed: com.android.traceur
+12-29 14:27:51.275   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AH8
+12-29 14:27:51.275   507   594 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-29 14:27:51.276   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AIA
+12-29 14:27:51.279   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AIE
+12-29 14:27:51.282  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.284   507   545 W VoiceInteractionManager: no available voice interaction services found for user 0
+12-29 14:27:51.289   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AII
+12-29 14:27:51.289   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AIM
+12-29 14:27:51.290   507   507 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AIQ
+12-29 14:27:51.298   507   545 W VoiceInteractionManager: no available voice interaction services found for user 0
+12-29 14:27:51.291  1008  1008 I chatty  : uid=1001(radio) com.android.phone identical 1 line
+12-29 14:27:51.298  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.308   727   757 I PermissionControllerServiceImpl: Updating user sensitive for uid 10102
+12-29 14:27:51.308   727   757 I PermissionControllerServiceImpl: Updating user sensitive for uid 10107
+12-29 14:27:51.315   507   545 E system_server: No package ID 7f found for ID 0x7f080271.
+12-29 14:27:51.315   507   545 E system_server: No package ID 7f found for ID 0x7f1212ec.
+12-29 14:27:51.315   507   545 E system_server: No package ID 7f found for ID 0x7f080270.
+12-29 14:27:51.315   507   545 E system_server: No package ID 7f found for ID 0x7f120592.
+12-29 14:27:51.315   507   545 E system_server: No package ID 7f found for ID 0x7f08026f.
+12-29 14:27:51.315   507   545 E system_server: No package ID 7f found for ID 0x7f120c2b.
+12-29 14:27:51.318  1282  1282 I InputAttributes: InputType.TYPE_NULL is specified
+12-29 14:27:51.318   333   333 I android.hardware.vibrator-service.example: Vibrator reporting capabilities
+12-29 14:27:51.322  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.328   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 1001
+12-29 14:27:51.329   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 10118
+12-29 14:27:51.331  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.333   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 10110
+12-29 14:27:51.336   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 10130
+12-29 14:27:51.337  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.337   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 10112
+12-29 14:27:51.347  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.354   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 10106
+12-29 14:27:51.355   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 10124
+12-29 14:27:51.356   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 1000
+12-29 14:27:51.356  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.366   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 10121
+12-29 14:27:51.367   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 10128
+12-29 14:27:51.367   727   937 I PermissionControllerServiceImpl: Updating user sensitive for uid 10090
+12-29 14:27:51.368   727   937 I PermissionControllerServiceImpl: Updating user sensitive for user 0
+12-29 14:27:51.371   727   776 I UserPackageInfos: updating UserPackageInfosLiveData for user 0
+12-29 14:27:51.371   727   780 I LancherPackagesLiveData: updating LauncherPackageLiveData
+12-29 14:27:51.384  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:51.387   936   979 D ModelWriter: removing items from db 
+12-29 14:27:51.387   936   979 D ModelWriter: java.lang.Exception
+12-29 14:27:51.387   936   979 D ModelWriter: 	at com.android.launcher3.model.ModelWriter.deleteItemsFromDatabase(ModelWriter.java:272)
+12-29 14:27:51.387   936   979 D ModelWriter: 	at com.android.launcher3.model.ModelWriter.deleteItemsFromDatabase(ModelWriter.java:262)
+12-29 14:27:51.387   936   979 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.deleteAndBindComponentsRemoved(BaseModelUpdateTask.java:111)
+12-29 14:27:51.387   936   979 D ModelWriter: 	at com.android.launcher3.model.PackageUpdatedTask.execute(PackageUpdatedTask.java:323)
+12-29 14:27:51.387   936   979 D ModelWriter: 	at com.android.launcher3.model.BaseModelUpdateTask.run(BaseModelUpdateTask.java:67)
+12-29 14:27:51.387   936   979 D ModelWriter: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-29 14:27:51.387   936   979 D ModelWriter: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-29 14:27:51.387   936   979 D ModelWriter: 	at android.os.Looper.loop(Looper.java:223)
+12-29 14:27:51.387   936   979 D ModelWriter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-29 14:27:51.395  1008  1008 D CarrierSvcBindHelper: No carrier app for: 0
+12-29 14:27:52.530  1403  1889 I MediaProvider: Scanned internal due to REASON_MOUNTED, found 230 items in 1646ms, 0 inserts 223 updates 0 deletes
+12-29 14:27:52.539  1403  1889 I MediaProvider: Scanned external_primary due to REASON_MOUNTED, found 14 items in 8ms, 0 inserts 0 updates 0 deletes
+12-29 14:27:52.540  1403  1889 I MediaProvider: End Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-29 14:27:51.349   507   545 I chatty  : uid=1000(system) android.bg identical 5 lines
+12-29 14:27:51.350   507   545 W VoiceInteractionManager: no available voice interaction services found for user 0
+12-29 14:27:53.225   507  1397 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-29 14:27:53.356  1282  1282 I LatinIME: Timeout waiting for dictionary load
+12-29 14:27:54.124   507  1710 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-29 14:27:54.125   507  1710 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-29 14:27:54.706   698   698 D AvrcpBrowsablePlayerConnector: Received a message: msg.what=2
+12-29 14:27:54.706   698   698 V AvrcpBrowsablePlayerConnector: Timed out waiting for players
+12-29 14:27:54.706   698   698 I AvrcpBrowsablePlayerConnector: Successfully connected to 0 browsable players.
+12-29 14:27:54.706   698   698 I AvrcpMediaPlayerList: init: Browsable Player list size is 0
+12-29 14:27:54.706   698   698 D AvrcpMediaPlayerList: Initializing list of current media players
+12-29 14:27:54.707   698   698 D AvrcpMediaPlayerList: Already have a controller for the player: com.ghadirb.aimusic, updating instead
+12-29 14:27:54.708   698   698 D AvrcpMediaPlayerList: setActivePlayer(): setting player to com.ghadirb.aimusic
+12-29 14:27:54.708   698   698 D AvrcpMediaPlayerList: sendMediaUpdate
+12-29 14:27:54.708   698   698 I AvrcpMediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-29 14:27:54.708   698   698 D AvrcpMediaPlayerList: sendMediaUpdate state=PlaybackState {state=0, position=0, buffered position=0, speed=0.0, updated=30645, actions=7339655, custom actions=[], active item id=0, error=null}
+12-29 14:27:54.708   698   698 D AvrcpTargetService: onMediaUpdated: track_changed=true state=true queue=true
+12-29 14:27:54.708   698   698 D AvrcpNativeInterface: sendMediaUpdate: metadata=true playStatus=true queue=true
+12-29 14:27:54.708   698   698 D AvrcpTargetJni: sendMediaUpdateNative
+12-29 14:27:54.708   698   698 I bt_stack: [INFO:avrcp_service.cc(346)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=1 :  play_state=1 :  queue=1
+12-29 14:27:55.185   419   419 I perfetto: probes_producer.cc:329  Producer stop (id=5)
+12-29 14:27:55.186   419   419 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+12-29 14:27:55.187   422   422 I perfetto: ng_service_impl.cc:1948 Tracing session 5 ended, total sessions:0
+12-29 14:27:55.403     0     0 W perfetto: disabled ftrace
+12-29 14:27:55.189   428  2302 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.ghadirb.aimusic/136/com.ghadirb.aimusic.MainActivity/raw_traces/1798554475189162306.perfetto_trace.pb
+12-29 14:28:00.002   716   716 D KeyguardClockSwitch: Updating clock: 228
+12-29 14:28:00.898  2085  2085 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10108; state: DISABLED
+12-29 14:28:02.939   158   158 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-29 14:28:03.154     0     0 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+12-29 14:28:03.157     0     0 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+12-29 14:28:03.160     0     0 I init    : Service 'apexd' (pid 213) exited with status 0 oneshot service took 30.861000 seconds in background
+12-29 14:28:03.163     0     0 I init    : Sending signal 9 to service 'apexd' (pid 213) process group...
+12-29 14:28:03.165     0     0 I libprocessgroup: Successfully killed process cgroup uid 0 pid 213 in 0ms
+12-29 14:28:03.597  1343  1343 D CellBroadcastReceiver: onReceive Intent { act=android.intent.action.SERVICE_STATE flg=0x1000010 cmp=com.android.cellbroadcastreceiver.module/com.android.cellbroadcastreceiver.CellBroadcastReceiver (has extras) }
+12-29 14:28:03.602  1008  1008 I Telephony: isRttCurrentlySupported -- regular acct, hasVoiceAvailability: false
+12-29 14:28:03.602  1008  1008 I Telephony:  isRttSupported: false
+12-29 14:28:03.602  1008  1008 I Telephony:  isRoaming: false
+12-29 14:28:03.602  1008  1008 I Telephony:  isOnWfc: false
+12-29 14:28:06.327   507   785 I ActivityManager: Killing 1964:com.android.localtransport/1000 (adj 975): empty #17
+12-29 14:28:06.348   282   282 I Zygote  : Process 1964 exited due to signal 9 (Killed)
+12-29 14:28:06.372   507   548 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 1964 in 44ms
+12-29 14:28:08.042   507   647 E WifiHealthMonitor:  Hit PackageManager exception
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: android.content.pm.PackageManager$NameNotFoundException: com.google.android.wifi
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:206)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:178)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.extractCurrentSoftwareBuildInfo(WifiHealthMonitor.java:545)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.postBootSwBuildCheck(WifiHealthMonitor.java:477)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.postBootDetectionHandler(WifiHealthMonitor.java:468)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.access$200(WifiHealthMonitor.java:70)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor$2.onAlarm(WifiHealthMonitor.java:163)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at android.app.AlarmManager$ListenerWrapper.run(AlarmManager.java:239)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at android.os.Looper.loop(Looper.java:223)
+12-29 14:28:08.042   507   647 E WifiHealthMonitor: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-29 14:28:08.080   507  1659 D WifiNl80211Manager: Scan result ready event
+12-29 14:28:08.080   507  1659 D WifiNative: Scan result ready event
+12-29 14:28:10.492     0     0 D logd    : logdr: UID=2000 GID=2000 PID=2370 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+12-29 14:28:10.314   299   299 D goldfish-address-space: claimShared: Ask to claim region [0x3fd373000 0x3fd43b000]
+12-29 14:28:10.451   160   160 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-29 14:28:10.452  2375  2375 I Gralloc4: mapper 4.x is not supported
+12-29 14:28:10.458  2375  2375 D HostConnection: createUnique: call
+12-29 14:28:10.459  2375  2375 D HostConnection: HostConnection::get() New Host Connection established 0x7ac9fdd54190, tid 2375
+12-29 14:28:10.459  2375  2375 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-29 14:28:10.459  2375  2375 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-29 14:28:10.467  2375  2375 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-29 14:28:10.504  2379  2381 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+12-29 14:28:10.519  2384  2386 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+12-29 14:28:10.590  2387  2387 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 14:28:10.591  2387  2387 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-29 14:28:10.591  2387  2387 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-29 14:28:10.591  2387  2387 I AndroidRuntime: Using default boot image
+12-29 14:28:10.591  2387  2387 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-29 14:28:10.591  2387  2387 I AndroidRuntime: Leaving lock profiling enabled
+12-29 14:28:10.591  2387  2387 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-29 14:28:10.593  2387  2387 I app_process: Core platform API reporting enabled, enforcing=false
+12-29 14:28:10.588  2387  2387 W app_process: type=1400 audit(0.0:35): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:10.588  2387  2387 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-29 14:28:10.588  2387  2387 W app_process: type=1400 audit(0.0:38): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:10.634  2387  2387 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-29 14:28:10.634  2387  2387 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-29 14:28:10.636  2387  2387 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-29 14:28:10.636  2387  2387 I app_process: The ClassLoaderContext is a special shared library.
+12-29 14:28:10.643  2387  2387 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-29 14:28:10.645  2387  2387 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 14:28:10.651  2387  2387 D AndroidRuntime: Shutting down VM
+12-29 14:28:14.148  2402  2402 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 14:28:14.149  2402  2402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-29 14:28:14.149  2402  2402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-29 14:28:14.149  2402  2402 I AndroidRuntime: Using default boot image
+12-29 14:28:14.149  2402  2402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-29 14:28:14.149  2402  2402 I AndroidRuntime: Leaving lock profiling enabled
+12-29 14:28:14.149  2402  2402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-29 14:28:14.150  2402  2402 I app_process: Core platform API reporting enabled, enforcing=false
+12-29 14:28:14.148  2402  2402 W app_process: type=1400 audit(0.0:39): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:14.148  2402  2402 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-29 14:28:14.148  2402  2402 W app_process: type=1400 audit(0.0:42): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:14.183  2402  2402 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-29 14:28:14.183  2402  2402 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-29 14:28:14.185  2402  2402 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-29 14:28:14.185  2402  2402 I app_process: The ClassLoaderContext is a special shared library.
+12-29 14:28:14.191  2402  2402 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-29 14:28:14.194  2402  2402 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 14:28:14.199  2402  2402 D AndroidRuntime: Shutting down VM
+12-29 14:28:17.678  2429  2429 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 14:28:17.679  2429  2429 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-29 14:28:17.679  2429  2429 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-29 14:28:17.679  2429  2429 I AndroidRuntime: Using default boot image
+12-29 14:28:17.679  2429  2429 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-29 14:28:17.679  2429  2429 I AndroidRuntime: Leaving lock profiling enabled
+12-29 14:28:17.679  2429  2429 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-29 14:28:17.680  2429  2429 I app_process: Core platform API reporting enabled, enforcing=false
+12-29 14:28:17.676  2429  2429 W app_process: type=1400 audit(0.0:43): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:17.676  2429  2429 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-29 14:28:17.676  2429  2429 W app_process: type=1400 audit(0.0:46): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:17.712  2429  2429 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-29 14:28:17.712  2429  2429 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-29 14:28:17.714  2429  2429 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-29 14:28:17.715  2429  2429 I app_process: The ClassLoaderContext is a special shared library.
+12-29 14:28:17.721  2429  2429 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-29 14:28:17.723  2429  2429 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 14:28:17.727  2429  2429 D AndroidRuntime: Shutting down VM
+12-29 14:28:18.149   507   651 D ConnectivityService: handleLingerComplete for [100 CELLULAR]
+12-29 14:28:21.205  2443  2443 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 14:28:21.206  2443  2443 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-29 14:28:21.206  2443  2443 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-29 14:28:21.206  2443  2443 I AndroidRuntime: Using default boot image
+12-29 14:28:21.206  2443  2443 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-29 14:28:21.206  2443  2443 I AndroidRuntime: Leaving lock profiling enabled
+12-29 14:28:21.206  2443  2443 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-29 14:28:21.207  2443  2443 I app_process: Core platform API reporting enabled, enforcing=false
+12-29 14:28:21.204  2443  2443 W app_process: type=1400 audit(0.0:47): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:21.204  2443  2443 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-29 14:28:21.204  2443  2443 W app_process: type=1400 audit(0.0:50): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:21.241  2443  2443 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-29 14:28:21.241  2443  2443 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-29 14:28:21.243  2443  2443 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-29 14:28:21.243  2443  2443 I app_process: The ClassLoaderContext is a special shared library.
+12-29 14:28:21.249  2443  2443 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-29 14:28:21.251  2443  2443 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 14:28:21.256  2443  2443 D AndroidRuntime: Shutting down VM
+12-29 14:28:21.379   507   640 I ActivityManager: Killing 2028:com.android.camera2/u0a107 (adj 985): empty #17
+12-29 14:28:21.380   507   640 I ActivityManager: Killing 2004:com.android.calendar/u0a110 (adj 985): empty #18
+12-29 14:28:21.380   507   640 I ActivityManager: Killing 1374:com.android.cellbroadcastreceiver/u0a67 (adj 995): empty #19
+12-29 14:28:21.387   282   282 I Zygote  : Process 2028 exited due to signal 9 (Killed)
+12-29 14:28:21.393   282   282 I Zygote  : Process 2004 exited due to signal 9 (Killed)
+12-29 14:28:21.611     0     0 I binder  : undelivered transaction 137758, process died.
+12-29 14:28:21.398   282   282 I Zygote  : Process 1374 exited due to signal 9 (Killed)
+12-29 14:28:21.425   507   548 I libprocessgroup: Successfully killed process cgroup uid 10107 pid 2028 in 45ms
+12-29 14:28:21.425   507   548 I libprocessgroup: Successfully killed process cgroup uid 10110 pid 2004 in 0ms
+12-29 14:28:21.425   507   548 I libprocessgroup: Successfully killed process cgroup uid 10067 pid 1374 in 0ms
+12-29 14:28:24.738  2457  2457 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 14:28:24.739  2457  2457 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-29 14:28:24.739  2457  2457 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-29 14:28:24.739  2457  2457 I AndroidRuntime: Using default boot image
+12-29 14:28:24.739  2457  2457 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-29 14:28:24.739  2457  2457 I AndroidRuntime: Leaving lock profiling enabled
+12-29 14:28:24.739  2457  2457 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-29 14:28:24.736  2457  2457 W app_process: type=1400 audit(0.0:51): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:24.740  2457  2457 I app_process: Core platform API reporting enabled, enforcing=false
+12-29 14:28:24.736  2457  2457 W app_process: type=1400 audit(0.0:52): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:24.736  2457  2457 I chatty  : uid=2000(shell) app_process identical 1 line
+12-29 14:28:24.736  2457  2457 W app_process: type=1400 audit(0.0:54): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8681 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-29 14:28:24.774  2457  2457 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-29 14:28:24.774  2457  2457 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-29 14:28:24.776  2457  2457 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-29 14:28:24.776  2457  2457 I app_process: The ClassLoaderContext is a special shared library.
+12-29 14:28:24.782  2457  2457 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-29 14:28:24.784  2457  2457 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 14:28:24.789  2457  2457 D AndroidRuntime: Shutting down VM
+12-29 14:28:28.236   299   299 D goldfish-address-space: claimShared: Ask to claim region [0x3fd373000 0x3fd43b000]
+12-29 14:28:28.239   160   160 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-29 14:28:28.239  2473  2473 I Gralloc4: mapper 4.x is not supported
+12-29 14:28:28.241  2473  2473 D HostConnection: createUnique: call
+12-29 14:28:28.242  2473  2473 D HostConnection: HostConnection::get() New Host Connection established 0x778064d86750, tid 2473
+12-29 14:28:28.242  2473  2473 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-29 14:28:28.242  2473  2473 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-29 14:28:28.250  2473  2473 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-29 14:28:28.494     0     0 D logd    : logdr: UID=2000 GID=2000 PID=2475 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
